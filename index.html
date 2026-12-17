@@ -8,21 +8,23 @@
 <meta name="description" content="ASC Business Solutions reviews your business energy, phones, broadband, cyber security and solar together, and helps you keep track of when each contract renews.">
 <link rel="icon" href="assets/asc-logo.png">
 <script>document.documentElement.classList.add('js');</script>
+<script>!function(d){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('amp-motion');setTimeout(function(){if(!(window.AMPMotion&&AMPMotion.ready)){d.classList.remove('amp-motion');d.setAttribute('data-amp-gaveup','')}},3000)}(document.documentElement)</script>
+<link rel="stylesheet" href="motion-kit/amp-motion.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 </head>
-<body>
+<body data-motion="sequence" data-motion-gap="0.15">
 <a class="skip" href="#main">Skip to main content</a>
 
 <header class="top" id="top">
   <div class="wrap top__inner">
     <a class="brand" href="#top" aria-label="ASC Business Solutions, home">
-      <span class="brand__mark"><img src="assets/asc-logo.png" alt="" width="748" height="562"></span>
-      <span class="brand__name">ASC <span>Business Solutions</span></span>
+      <span class="brand__mark" data-motion-step="0"><img src="assets/asc-logo.png" alt="" width="748" height="562"></span>
+      <span class="brand__name" data-motion="letters" data-motion-step="0">ASC <span>Business Solutions</span></span>
     </a>
-    <nav class="nav" aria-label="Main">
+    <nav class="nav" aria-label="Main" data-motion-step="1">
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
       <ul id="nav-list">
         <li><a href="#services">Services</a></li>
@@ -32,8 +34,8 @@
         <li><a href="#mike">About</a></li>
       </ul>
     </nav>
-    <a class="top__phone" href="tel:+442036682112"><span class="top__phone-full">0203 668 2112</span><span class="top__phone-short" aria-hidden="true">Call</span></a>
-    <a class="btn btn--small" href="#contact">Free review</a>
+    <a class="top__phone" data-motion-step="1" href="tel:+442036682112"><span class="top__phone-full">0203 668 2112</span><span class="top__phone-short" aria-hidden="true">Call</span></a>
+    <a class="btn btn--small" data-motion-step="1" href="#contact">Free review</a>
   </div>
 </header>
 
@@ -43,17 +45,17 @@
 <section class="hero">
   <div class="wrap hero__grid">
     <div class="hero__copy">
-      <p class="hero__kicker">For UK businesses and households</p>
-      <h1>Your energy, phones and broadband all renew on different dates. We help you keep track of every one.</h1>
-      <p class="hero__lede">ASC reviews your business energy, telecoms, connectivity, cyber security and solar together, shows you where you could be paying less, and stays your one point of contact after you switch.</p>
-      <div class="hero__actions">
+      <p class="hero__kicker" data-motion-step="2">For UK businesses and households</p>
+      <h1 data-motion="lines" data-motion-step="3">Your energy, phones and broadband all renew on different dates. We help you keep track of every one.</h1>
+      <p class="hero__lede" data-motion-step="4">ASC reviews your business energy, telecoms, connectivity, cyber security and solar together, shows you where you could be paying less, and stays your one point of contact after you switch.</p>
+      <div class="hero__actions" data-motion-step="5">
         <a class="btn" href="#contact">Send us a recent bill</a>
         <a class="btn btn--ghost" href="tel:+442036682112">Call 0203 668 2112</a>
       </div>
-      <p class="hero__small">Free, no-obligation review. You deal with Mike and ASC directly, not a call centre.</p>
+      <p class="hero__small" data-motion-step="5">Free, no-obligation review. You deal with Mike and ASC directly, not a call centre.</p>
     </div>
 
-    <figure class="cal" aria-label="Example: seven contracts renewing in seven different months">
+    <figure class="cal" data-motion="unveil" data-motion-step="4" aria-label="Example: seven contracts renewing in seven different months">
       <figcaption class="cal__head">
         <span>An example year</span>
         <span class="cal__count">7 contracts, 7 renewal dates</span>
@@ -378,5 +380,8 @@
 </aside>
 
 <script src="js/site.js" defer></script>
+<script defer src="motion-kit/vendor/gsap.min.js"></script>
+<script defer src="motion-kit/vendor/SplitText.min.js"></script>
+<script defer src="motion-kit/amp-motion.js"></script>
 </body>
 </html>
